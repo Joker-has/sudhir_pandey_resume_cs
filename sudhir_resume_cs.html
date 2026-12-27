@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Sudhir Pandey | SOC Analyst L1, Cybersecurity Analyst, Pune</title>
+<title>Sudhir Pandey | SOC Associate L1, Cybersecurity Associate, Pune</title>
 <meta name="description" content="Portfolio of Sudhir Pandey: SOC operations, phishing investigation, malware analysis and Microsoft security.">
-<meta property="og:title" content="Sudhir Pandey | Cybersecurity Analyst"><meta property="og:description" content="SOC operations, phishing investigation and Microsoft security."><meta property="og:type" content="website">
+<meta property="og:title" content="Sudhir Pandey | Cybersecurity Associate"><meta property="og:description" content="SOC operations, phishing investigation and Microsoft security."><meta property="og:type" content="website">
 <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#030605;--bg2:#080E0B;--g:#39FF14;--c:#00F5FF;--t:#E5F5EA;--m:#82958A;--l:#39ff1433;color-scheme:dark}
@@ -35,14 +35,14 @@ summary{cursor:pointer;color:var(--c);margin-top:10px}
 <canvas id="fx" aria-hidden="true"></canvas><div id="glow"></div>
 <nav aria-label="Main"><b>root@sudhir</b><button id="menu">Menu</button></nav>
 <main>
-<section class="hero" id="home"><h1>Sudhir<br>Pandey</h1><h3>SOC Analyst L1 | Cybersecurity Analyst</h3>
+<section class="hero" id="home"><h1>Sudhir<br>Pandey</h1><h3>SOC Associate L1 | Cybersecurity Associate</h3>
 <p style="font-size:1.15rem;margin:16px 0">Defending digital environments. Detecting threats. Strengthening security.</p>
 <p class="m" style="max-width:70ch">Cybersecurity professional with practical experience in SOC operations, security monitoring, endpoint protection, phishing investigation, malware analysis, and incident response workflows.</p>
 <div class="row"><button data-resume>Download my resume</button><a class="btn" href="#experience">Explore my experience</a><a class="btn" href="#contact">Initiate contact</a></div>
 <div class="grid" id="stats"></div></section>
 <section id="terminal" class="rv"><h2>Interactive terminal</h2><div id="term"><div id="out" aria-live="polite">Type help, or tap a command below. Up/down recalls history, Tab completes.</div>
 <label style="display:flex;gap:8px;align-items:center">root@sudhir:~#<input id="cmd" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Terminal command"></label><div id="sug"></div></div></section>
-<section id="about" class="rv"><h2>Operator profile</h2><div class="grid"><div class="card"><h3>ID: Sudhir Pandey</h3><p>SOC Analyst L1<br>Western Nomads<br>Pune, Maharashtra, India<br>1 year experience</p></div><div class="card"><p id="sum"></p></div><div class="card"><h3>Focus and objective</h3><p>SOC operations, phishing investigation, malware analysis and Microsoft security. I aim to keep strengthening my detection and incident response skills in a security operations team.</p></div></div></section>
+<section id="about" class="rv"><h2>Operator profile</h2><div class="grid"><div class="card"><h3>ID: Sudhir Pandey</h3><p>SOC Associate L1<br>Western Nomads<br>Pune, Maharashtra, India<br>1 year experience</p></div><div class="card"><p id="sum"></p></div><div class="card"><h3>Focus and objective</h3><p>SOC operations, phishing investigation, malware analysis and Microsoft security. I aim to keep strengthening my detection and incident response skills in a security operations team.</p></div></div></section>
 <section id="experience" class="rv"><h2>Security operations history</h2><h3>Cybersecurity Associate, Western Nomads</h3><p class="m">1 year</p><div class="time grid" id="exp" style="margin-top:16px"></div></section>
 <section id="skills" class="rv"><h2>Security arsenal</h2><p class="m">Select a skill to highlight it.</p><div class="grid" id="sk"></div></section>
 <section id="projects" class="rv"><h2>Cyber lab</h2><p class="m">Three independently built labs.</p><div class="grid" id="pj"></div></section>
@@ -76,7 +76,7 @@ $('#soc').innerHTML=link(LINKS.LinkedIn,'LinkedIn');
 // Resume PDF, generated in the browser
 function resume(){
 const wrap=s=>s.match(/.{1,88}(\s|$)/g).map(x=>x.trim());
-const L=['SUDHIR PANDEY','SOC Analyst L1 | Cybersecurity Analyst','Pune, Maharashtra, India | '+EMAIL,'','SUMMARY',...wrap(SUM),'','EXPERIENCE','Cybersecurity Associate, Western Nomads (1 year)',...EXP.flatMap(x=>wrap('- '+x)),'','SKILLS',...Object.entries(SK).flatMap(([k,v])=>wrap(k+': '+v.replace(/,/g,', '))),'','PROJECTS',...PJ.map(p=>'- '+p[0]),'','CERTIFICATIONS (2026)',...CT.map(c=>c[0]+': '+c[1]),'','EDUCATION','B.Tech Computer Science, DY Patil University, Pune (2025), CGPA 8.99/10'];
+const L=['SUDHIR PANDEY','SOC Associate L1 | Cybersecurity Associate','Pune, Maharashtra, India | '+EMAIL,'','SUMMARY',...wrap(SUM),'','EXPERIENCE','Cybersecurity Associate, Western Nomads (1 year)',...EXP.flatMap(x=>wrap('- '+x)),'','SKILLS',...Object.entries(SK).flatMap(([k,v])=>wrap(k+': '+v.replace(/,/g,', '))),'','PROJECTS',...PJ.map(p=>'- '+p[0]),'','CERTIFICATIONS (2026)',...CT.map(c=>c[0]+': '+c[1]),'','EDUCATION','B.Tech Computer Science, DY Patil University, Pune (2025), CGPA 8.99/10'];
 const esc=s=>s.replace(/[\\()]/g,'\\$&'),pages=[];while(L.length)pages.push(L.splice(0,50));
 const o=['<</Type/Catalog/Pages 2 0 R>>',`<</Type/Pages/Count ${pages.length}/Kids[${pages.map((p,i)=>4+i*2+' 0 R').join(' ')}]>>`,'<</Type/Font/Subtype/Type1/BaseFont/Helvetica>>'];
 pages.forEach((p,i)=>{const s='BT /F1 10 Tf 15 TL 50 800 Td '+p.map(l=>`(${esc(l)}) Tj T*`).join(' ')+' ET';o.push(`<</Type/Page/Parent 2 0 R/MediaBox[0 0 595 842]/Resources<</Font<</F1 3 0 R>>>>/Contents ${5+i*2} 0 R>>`,`<</Length ${s.length}>>stream\n${s}\nendstream`)});
@@ -86,7 +86,7 @@ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([pdf],{t
 document.querySelectorAll('[data-resume]').forEach(b=>b.onclick=resume);
 
 // Terminal
-const C={help:()=>'Commands: '+Object.keys(C).join(', '),whoami:()=>'Sudhir Pandey, SOC Analyst L1 | Cybersecurity Analyst',about:()=>SUM,experience:()=>'Cybersecurity Associate, Western Nomads, 1 year\n- '+EXP.join('\n- '),skills:()=>Object.entries(SK).map(([k,v])=>k+': '+v.replace(/,/g,', ')).join('\n'),certifications:()=>CT.map(c=>c.join(': ')+' (2026)').join('\n'),projects:()=>PJ.map(p=>p[0]).join('\n'),education:()=>'B.Tech Computer Science, DY Patil University, Pune, 2025, CGPA 8.99/10',contact:()=>EMAIL,clear:()=>'',resume:()=>(resume(),'Downloading resume...')};
+const C={help:()=>'Commands: '+Object.keys(C).join(', '),whoami:()=>'Sudhir Pandey, SOC Associate L1 | Cybersecurity Associate',about:()=>SUM,experience:()=>'Cybersecurity Associate, Western Nomads, 1 year\n- '+EXP.join('\n- '),skills:()=>Object.entries(SK).map(([k,v])=>k+': '+v.replace(/,/g,', ')).join('\n'),certifications:()=>CT.map(c=>c.join(': ')+' (2026)').join('\n'),projects:()=>PJ.map(p=>p[0]).join('\n'),education:()=>'B.Tech Computer Science, DY Patil University, Pune, 2025, CGPA 8.99/10',contact:()=>EMAIL,clear:()=>'',resume:()=>(resume(),'Downloading resume...')};
 const out=$('#out'),cmd=$('#cmd'),H=[];let h=0,timer,full='',line;
 function run(v){v=v.trim().toLowerCase();if(!v)return;H.push(v);h=H.length;cmd.value='';clearInterval(timer);if(line)line.textContent=full;if(v=='clear'){out.textContent='';return}
 out.append('\n$ '+v+'\n');line=document.createElement('span');out.append(line);full=C.hasOwnProperty(v)?C[v]():'Command not found. Type help.';let i=0;timer=setInterval(()=>{i+=6;line.textContent=full.slice(0,i);out.scrollTop=out.scrollHeight;if(i>=full.length)clearInterval(timer)},15)}

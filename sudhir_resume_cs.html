@@ -1,0 +1,120 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sudhir Pandey | SOC Analyst L1, Cybersecurity Analyst, Pune</title>
+<meta name="description" content="Portfolio of Sudhir Pandey: SOC operations, phishing investigation, malware analysis and Microsoft security.">
+<meta property="og:title" content="Sudhir Pandey | Cybersecurity Analyst"><meta property="og:description" content="SOC operations, phishing investigation and Microsoft security."><meta property="og:type" content="website">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#030605;--bg2:#080E0B;--g:#39FF14;--c:#00F5FF;--t:#E5F5EA;--m:#82958A;--l:#39ff1433;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:60px}
+body{background:var(--bg);color:var(--t);font:15px/1.7 'JetBrains Mono',monospace;overflow-x:hidden}
+h1,h2,h3{font-family:'Chakra Petch',sans-serif;line-height:1.15}h2{font-size:clamp(1.6rem,4vw,2.4rem);color:var(--c);margin-bottom:24px}h3{color:var(--g)}
+a{color:var(--c)}canvas{position:fixed;inset:0;z-index:-1}
+#glow{position:fixed;width:360px;height:360px;margin:-180px;border-radius:50%;background:radial-gradient(#00f5ff14,transparent 70%);pointer-events:none;left:-400px}
+nav{position:fixed;top:0;width:100%;z-index:5;background:#030605ee;border-bottom:1px solid var(--l);display:flex;gap:18px;padding:12px 5%;align-items:center;flex-wrap:wrap}
+nav b{margin-right:auto;color:var(--g)}nav a{text-decoration:none;color:var(--t)}nav a:hover,h1:hover{text-shadow:2px 0 var(--c),-2px 0 var(--g)}#menu{display:none}
+section{max-width:1100px;margin:auto;padding:80px 20px}
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center}h1{font-size:clamp(3rem,11vw,7.5rem);text-transform:uppercase}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:16px}
+.card{background:#080e0bd9;backdrop-filter:blur(6px);border:1px solid var(--l);padding:20px;transition:.2s}.card:hover{border-color:var(--g);box-shadow:0 0 18px #39ff1433}
+button,.btn{font:inherit;background:none;color:var(--g);border:1px solid var(--g);padding:10px 16px;cursor:pointer;text-decoration:none;display:inline-block}
+button:hover,.btn:hover{background:var(--g);color:var(--bg)}:focus-visible{outline:2px solid var(--c)}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0}.m{color:var(--m)}
+.chip{font-size:13px;padding:4px 10px;margin:4px 4px 0 0;color:var(--t);border-color:var(--l)}.chip.on{background:var(--c);color:var(--bg)}
+#out{height:340px;overflow:auto;white-space:pre-wrap;word-break:break-word}#term{border:1px solid var(--g);background:#000d;padding:16px}
+input,textarea{width:100%;font:inherit;background:var(--bg2);color:var(--t);border:1px solid var(--l);padding:10px}
+#cmd{border:0;background:none;color:var(--g);caret-color:var(--g)}
+.time{border-left:2px solid var(--g);padding-left:20px}.time .card{position:relative}.time .card:before{content:'';position:absolute;left:-25px;top:26px;width:8px;height:8px;background:var(--g)}
+summary{cursor:pointer;color:var(--c);margin-top:10px}
+.rv{opacity:0;transform:translateY(20px);transition:.6s}.rv.in{opacity:1;transform:none}
+#boot{position:fixed;inset:0;z-index:9;background:var(--bg);display:grid;place-content:center;gap:8px;padding:20px;color:var(--g);transition:opacity .5s}
+#bar{height:4px;background:var(--g);width:0;transition:width .4s}
+@media(max-width:700px){#menu{display:block}nav .lk{display:none;width:100%}nav.open .lk{display:block}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style></head><body>
+<div id="boot" role="status"><div id="log"></div><div id="bar"></div><button id="skip">Skip intro</button></div>
+<canvas id="fx" aria-hidden="true"></canvas><div id="glow"></div>
+<nav aria-label="Main"><b>root@sudhir</b><button id="menu">Menu</button></nav>
+<main>
+<section class="hero" id="home"><h1>Sudhir<br>Pandey</h1><h3>SOC Analyst L1 | Cybersecurity Analyst</h3>
+<p style="font-size:1.15rem;margin:16px 0">Defending digital environments. Detecting threats. Strengthening security.</p>
+<p class="m" style="max-width:70ch">Cybersecurity professional with practical experience in SOC operations, security monitoring, endpoint protection, phishing investigation, malware analysis, and incident response workflows.</p>
+<div class="row"><button data-resume>Download my resume</button><a class="btn" href="#experience">Explore my experience</a><a class="btn" href="#contact">Initiate contact</a></div>
+<div class="grid" id="stats"></div></section>
+<section id="terminal" class="rv"><h2>Interactive terminal</h2><div id="term"><div id="out" aria-live="polite">Type help, or tap a command below. Up/down recalls history, Tab completes.</div>
+<label style="display:flex;gap:8px;align-items:center">root@sudhir:~#<input id="cmd" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Terminal command"></label><div id="sug"></div></div></section>
+<section id="about" class="rv"><h2>Operator profile</h2><div class="grid"><div class="card"><h3>ID: Sudhir Pandey</h3><p>SOC Analyst L1<br>Western Nomads<br>Pune, Maharashtra, India<br>1 year experience</p></div><div class="card"><p id="sum"></p></div><div class="card"><h3>Focus and objective</h3><p>SOC operations, phishing investigation, malware analysis and Microsoft security. I aim to keep strengthening my detection and incident response skills in a security operations team.</p></div></div></section>
+<section id="experience" class="rv"><h2>Security operations history</h2><h3>Cybersecurity Associate, Western Nomads</h3><p class="m">1 year</p><div class="time grid" id="exp" style="margin-top:16px"></div></section>
+<section id="skills" class="rv"><h2>Security arsenal</h2><p class="m">Select a skill to highlight it.</p><div class="grid" id="sk"></div></section>
+<section id="projects" class="rv"><h2>Cyber lab</h2><p class="m">Three independently built labs.</p><div class="grid" id="pj"></div></section>
+<section id="certifications" class="rv"><h2>Certifications</h2><div class="grid" id="ct"></div></section>
+<section id="education" class="rv"><h2>Education and achievements</h2><div class="grid"><div class="card"><h3>B.Tech, Computer Science</h3><p>DY Patil University, Pune, Maharashtra<br>Graduated 2025<br>CGPA 8.99 / 10</p></div><div class="card"><ul id="ach" style="padding-left:18px"></ul></div></div></section>
+<section id="contact" class="rv"><h2>Secure communication</h2><div class="grid"><div><p><a href="mailto:sudhirpandeysu@gmail.com">sudhirpandeysu@gmail.com</a></p><p id="soc"></p><div class="row"><a class="btn" href="mailto:sudhirpandeysu@gmail.com">Email me</a><button data-resume>Download my resume</button></div></div>
+<form id="form" class="grid" style="grid-template-columns:1fr"><input name="n" placeholder="Your name" aria-label="Your name" required><input name="e" type="email" placeholder="Your email" aria-label="Your email" required><textarea name="msg" rows="4" placeholder="Message" aria-label="Message" required></textarea><button>Open in email app</button></form></div></section>
+</main>
+<script>
+// EDIT THESE: paste full https:// URLs
+const LINKS={LinkedIn:'https://www.linkedin.com/in/sudhir-pandey-b575913a4/',certs:['','','']};
+const $=s=>document.querySelector(s),EMAIL='sudhirpandeysu@gmail.com';
+const SUM='Cybersecurity professional with one year of hands-on experience in SOC operations, phishing investigation, malware analysis, security monitoring, Microsoft security technologies, endpoint protection, incident investigation, and cybersecurity policy implementation.';
+const EXP=['Implementing organizational cybersecurity policies','Conducting security audits and assessments','Monitoring endpoint devices and security activities','Working with Microsoft Sentinel, Defender and Entra ID','Investigating suspicious emails, URLs, attachments and phishing patterns','Supporting incident investigation, malware containment, cleanup and remediation','Performing alert triage and escalation','Preparing security documentation and investigation reports','Supporting password and data protection policies','Supporting security awareness and internal security communication'];
+const SK={'SOC operations':'SOC Operations,Incident Monitoring and Response,Alert Triage and Escalation,Threat Detection,Log Analysis,Phishing Investigation','Microsoft security':'Microsoft Sentinel,Microsoft Defender,Microsoft Defender XDR,Microsoft Entra ID,Azure Portal','Frameworks':'MITRE ATT&CK,Cyber Kill Chain,Incident Response Lifecycle,Threat Hunting Fundamentals','Networking':'TCP/IP,DNS,DHCP,HTTP/HTTPS,IPv4 and IPv6,VPN Fundamentals','Other':'Microsoft Azure,Windows Administration,Malware Analysis Basics,Identity and Access Management,Security Documentation'};
+const PJ=[['SIEM Lab','security information and event management (SIEM)'],['Phishing Analysis Lab','phishing analysis'],['SOC Simulation Lab','SOC simulation']];
+const CT=[['AZ-900','Microsoft Azure Fundamentals'],['DP-700','Microsoft Certified: Fabric Data Engineer Associate'],['SC-900','Microsoft Security, Compliance, and Identity Fundamentals']];
+const ACH=['Achieved 8.99 CGPA in B.Tech Computer Science','Independently developed three cybersecurity lab projects','Earned Microsoft AZ-900, DP-700 and SC-900 certifications','Developed and supported organizational security documentation and policies','Applied MITRE ATT&CK concepts to security detection and response'];
+const link=(u,t)=>u?`<a href="${u}" target="_blank" rel="noopener">${t}</a>`:`<span class="m">${t}: link to be added</span>`;
+$('#sum').textContent=SUM;
+$('#stats').innerHTML=[['Experience','1 year'],['Role','Cybersecurity Associate'],['Specialization','Security Operations'],['Location','Pune, India']].map(([a,b])=>`<div class="card"><span class="m">${a}</span><h3>${b}</h3></div>`).join('');
+$('#exp').style.gridTemplateColumns='1fr';
+$('#exp').innerHTML=EXP.map((x,i)=>`<div class="card">${['📜','🔎','💻','🛡️','🎣','🧯','🚨','📝','🔐','📣'][i]} ${x}</div>`).join('');
+$('#sk').innerHTML=Object.entries(SK).map(([k,v])=>`<div class="card"><h3>${k}</h3>${v.split(',').map(s=>`<button class="chip">${s}</button>`).join('')}</div>`).join('');
+$('#sk').onclick=e=>e.target.matches('.chip')&&e.target.classList.toggle('on');
+$('#pj').innerHTML=PJ.map(([n,d],i)=>`<article class="card"><h3>${n}</h3><p>Independently built lab focused on ${d}.</p><details><summary>Show details</summary><p>Objective: hands-on practice in ${d}.<br>Tools and technologies: to be added.</p></details></article>`).join('');
+$('#ct').innerHTML=CT.map(([c,n],i)=>`<div class="card" style="border-top:3px solid var(--c)"><h2>${c}</h2><p>${n}</p><p class="m">Issued by Microsoft, 2026</p>${link(LINKS.certs[i],'Verify')}</div>`).join('');
+$('#ach').innerHTML=ACH.map(a=>`<li>${a}</li>`).join('');
+$('#soc').innerHTML=link(LINKS.LinkedIn,'LinkedIn');
+
+// Resume PDF, generated in the browser
+function resume(){
+const wrap=s=>s.match(/.{1,88}(\s|$)/g).map(x=>x.trim());
+const L=['SUDHIR PANDEY','SOC Analyst L1 | Cybersecurity Analyst','Pune, Maharashtra, India | '+EMAIL,'','SUMMARY',...wrap(SUM),'','EXPERIENCE','Cybersecurity Associate, Western Nomads (1 year)',...EXP.flatMap(x=>wrap('- '+x)),'','SKILLS',...Object.entries(SK).flatMap(([k,v])=>wrap(k+': '+v.replace(/,/g,', '))),'','PROJECTS',...PJ.map(p=>'- '+p[0]),'','CERTIFICATIONS (2026)',...CT.map(c=>c[0]+': '+c[1]),'','EDUCATION','B.Tech Computer Science, DY Patil University, Pune (2025), CGPA 8.99/10'];
+const esc=s=>s.replace(/[\\()]/g,'\\$&'),pages=[];while(L.length)pages.push(L.splice(0,50));
+const o=['<</Type/Catalog/Pages 2 0 R>>',`<</Type/Pages/Count ${pages.length}/Kids[${pages.map((p,i)=>4+i*2+' 0 R').join(' ')}]>>`,'<</Type/Font/Subtype/Type1/BaseFont/Helvetica>>'];
+pages.forEach((p,i)=>{const s='BT /F1 10 Tf 15 TL 50 800 Td '+p.map(l=>`(${esc(l)}) Tj T*`).join(' ')+' ET';o.push(`<</Type/Page/Parent 2 0 R/MediaBox[0 0 595 842]/Resources<</Font<</F1 3 0 R>>>>/Contents ${5+i*2} 0 R>>`,`<</Length ${s.length}>>stream\n${s}\nendstream`)});
+let pdf='%PDF-1.4\n';const at=o.map((b,i)=>{const n=pdf.length;pdf+=`${i+1} 0 obj\n${b}\nendobj\n`;return n});
+const x=pdf.length;pdf+=`xref\n0 ${o.length+1}\n0000000000 65535 f \n${at.map(n=>String(n).padStart(10,'0')+' 00000 n \n').join('')}trailer\n<</Size ${o.length+1}/Root 1 0 R>>\nstartxref\n${x}\n%%EOF`;
+const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([pdf],{type:'application/pdf'}));a.download='Sudhir_Pandey_Resume.pdf';a.click()}
+document.querySelectorAll('[data-resume]').forEach(b=>b.onclick=resume);
+
+// Terminal
+const C={help:()=>'Commands: '+Object.keys(C).join(', '),whoami:()=>'Sudhir Pandey, SOC Analyst L1 | Cybersecurity Analyst',about:()=>SUM,experience:()=>'Cybersecurity Associate, Western Nomads, 1 year\n- '+EXP.join('\n- '),skills:()=>Object.entries(SK).map(([k,v])=>k+': '+v.replace(/,/g,', ')).join('\n'),certifications:()=>CT.map(c=>c.join(': ')+' (2026)').join('\n'),projects:()=>PJ.map(p=>p[0]).join('\n'),education:()=>'B.Tech Computer Science, DY Patil University, Pune, 2025, CGPA 8.99/10',contact:()=>EMAIL,clear:()=>'',resume:()=>(resume(),'Downloading resume...')};
+const out=$('#out'),cmd=$('#cmd'),H=[];let h=0,timer,full='',line;
+function run(v){v=v.trim().toLowerCase();if(!v)return;H.push(v);h=H.length;cmd.value='';clearInterval(timer);if(line)line.textContent=full;if(v=='clear'){out.textContent='';return}
+out.append('\n$ '+v+'\n');line=document.createElement('span');out.append(line);full=C.hasOwnProperty(v)?C[v]():'Command not found. Type help.';let i=0;timer=setInterval(()=>{i+=6;line.textContent=full.slice(0,i);out.scrollTop=out.scrollHeight;if(i>=full.length)clearInterval(timer)},15)}
+cmd.onkeydown=e=>{if(e.key=='Enter')run(cmd.value);else if(e.key=='ArrowUp'||e.key=='ArrowDown'){e.preventDefault();h=Math.max(0,Math.min(H.length,h+(e.key=='ArrowUp'?-1:1)));cmd.value=H[h]||''}else if(e.key=='Tab'&&cmd.value){const m=Object.keys(C).find(k=>k.startsWith(cmd.value));if(m&&m!=cmd.value){e.preventDefault();cmd.value=m}}};
+$('#sug').innerHTML=Object.keys(C).map(k=>`<button class="chip">${k}</button>`).join('');$('#sug').onclick=e=>e.target.matches('.chip')&&run(e.target.textContent);
+
+// Navigation, sound, form
+const nav=$('nav');nav.insertAdjacentHTML('beforeend',['terminal','about','experience','skills','projects','certifications','education','contact'].map(s=>`<a class="lk" href="#${s}">${s[0].toUpperCase()+s.slice(1)}</a>`).join('')+'<button id="snd" aria-pressed="false">Sound off</button>');
+$('#menu').onclick=()=>nav.classList.toggle('open');nav.addEventListener('click',e=>e.target.matches('a')&&nav.classList.remove('open'));
+let sound=false,ac;$('#snd').onclick=e=>{sound=!sound;e.target.textContent=sound?'Sound on':'Sound off';e.target.setAttribute('aria-pressed',sound)};
+addEventListener('click',e=>{if(!sound||!e.target.closest('button,a'))return;ac=ac||new AudioContext();const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=880;g.gain.value=.03;o.connect(g).connect(ac.destination);o.start();o.stop(ac.currentTime+.05)});
+$('#form').onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);location.href=`mailto:${EMAIL}?subject=${encodeURIComponent('Portfolio enquiry from '+f.get('n'))}&body=${encodeURIComponent(f.get('msg')+'\n\nReply to: '+f.get('e'))}`};
+
+// Effects
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.02});document.querySelectorAll('.rv').forEach(s=>io.observe(s));
+addEventListener('pointermove',e=>{$('#glow').style.left=e.clientX+'px';$('#glow').style.top=e.clientY+'px'});
+if(matchMedia('(pointer:fine)').matches)document.body.style.cursor=`url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' fill='none' stroke='%2339FF14' stroke-width='2'><path d='M2 2l7 18 3-8 8-3z'/></svg>") 2 2,auto`;
+const cv=$('#fx'),x=cv.getContext('2d');let drops,N,last=0;
+function size(){cv.width=innerWidth;cv.height=innerHeight;drops=Array.from({length:Math.ceil(cv.width/28)},()=>Math.random()*cv.height);N=Array.from({length:innerWidth<700?20:45},()=>[Math.random()*cv.width,Math.random()*cv.height,Math.random()-.5,Math.random()-.5])}
+function draw(t){if(!still)requestAnimationFrame(draw);if(t-last<50&&!still)return;last=t;x.clearRect(0,0,cv.width,cv.height);x.font='14px monospace';
+drops.forEach((y,i)=>{for(let k=0;k<8;k++){x.fillStyle=`rgba(57,255,20,${.18-k*.022})`;x.fillText(Math.random()<.5?'0':'1',i*28,y-k*16)}drops[i]=y>cv.height+120?0:y+8});
+N.forEach((a,i)=>{a[0]=(a[0]+a[2]+cv.width)%cv.width;a[1]=(a[1]+a[3]+cv.height)%cv.height;x.fillStyle='#00f5ff88';x.fillRect(a[0],a[1],2,2);N.slice(i+1).forEach(b=>{const d=Math.hypot(a[0]-b[0],a[1]-b[1]);if(d<130){x.strokeStyle=`rgba(0,245,255,${(1-d/130)*.25})`;x.beginPath();x.moveTo(a[0],a[1]);x.lineTo(b[0],b[1]);x.stroke()}})})}
+size();addEventListener('resize',size);requestAnimationFrame(draw);
+
+// Boot
+const boot=$('#boot'),done=()=>{boot.style.opacity=0;setTimeout(()=>boot.remove(),500)};
+$('#skip').onclick=done;
+const B=['Initializing secure environment','Loading security modules','Authenticating operator','Establishing connection','Profile access granted'];let n=0;
+(function step(){if(still||n==B.length)return done();if(!$('#log'))return;$('#log').insertAdjacentHTML('beforeend',`<p>[${B[n].toUpperCase()}]</p>`);$('#bar').style.width=++n*20+'%';setTimeout(step,450)})();
+</script></body></html>
